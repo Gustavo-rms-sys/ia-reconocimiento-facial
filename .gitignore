@@ -1,0 +1,15 @@
+# Dataset de rostros: datos biometricos, NUNCA se versiona
+photo/
+
+# Modelos entrenados sobre ese dataset
+*.h5
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
